@@ -1,2 +1,2 @@
 # gitadypu
-project by divya
+project by divya - for adypu
